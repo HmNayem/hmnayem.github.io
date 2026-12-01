@@ -20,20 +20,13 @@ description: HM Nayem is a statistician and data scientist researching regulariz
         Miami, Florida · Florida International University
       </p>
     </div>
-    <div class="hero-art" aria-label="Illustration of a statistical trend line">
-      <div class="orbit"></div>
-      <div class="chart-card">
-        <div class="chart-card-top"><strong>Research in motion</strong><span>DATA → INSIGHT</span></div>
-        <svg viewBox="0 0 340 190" role="img" aria-label="A rising trend line over a statistical chart">
-          <defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#75e0c1" stop-opacity=".25"></stop><stop offset="1" stop-color="#75e0c1" stop-opacity="0"></stop></linearGradient></defs>
-          <path class="chart-grid" d="M15 35H325M15 80H325M15 125H325M15 170H325"></path>
-          <path class="chart-fill" d="M15 150C45 138 48 128 75 132S113 112 139 121 173 91 199 99 235 59 258 72 292 36 325 31V175H15Z"></path>
-          <path class="chart-line" d="M15 150C45 138 48 128 75 132S113 112 139 121 173 91 199 99 235 59 258 72 292 36 325 31"></path>
-          <circle class="chart-dot" cx="258" cy="72" r="6"></circle>
-        </svg>
-        <div class="chart-label">Methodology · Modeling · Meaning</div>
-      </div>
-      <div class="floating-note"><strong>Evidence-led</strong><span>Reproducible research, real-world impact</span></div>
+    <div class="hero-art">
+      <div class="portrait-orbit"></div>
+      <figure class="portrait-card">
+        <img src="{{ '/assets/profile.jpg' | relative_url }}" alt="Portrait of HM Nayem" width="800" height="1200" fetchpriority="high">
+      </figure>
+      <div class="portrait-note"><span class="portrait-note-dot"></span><span><strong>PhD Candidate</strong><small>Applied Mathematics · Statistics</small></span></div>
+      <div class="portrait-seal" aria-hidden="true">FIU</div>
     </div>
   </section>
 
