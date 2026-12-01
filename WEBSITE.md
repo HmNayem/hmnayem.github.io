@@ -1,12 +1,12 @@
 # About This Website
 
-This repository is HM Nayem's professional portfolio, built as a Jekyll site for GitHub Pages (theme: `jekyll-theme-minimal`).
+This repository is HM Nayem's professional portfolio, built with Jekyll and published on GitHub Pages. The custom responsive design includes a dark/light theme switch, mobile navigation, and searchable publication and presentation listings.
 
 ## Site Structure
 
 | Page | File | Content |
 |------|------|---------|
-| Home | `index.md` | Introduction, highlights, featured publications |
+| Home | `index.md` | Research introduction, highlights, selected publications and projects |
 | Resume | `README.md` | Full resume: education, experience, skills, publications, awards |
 | About | `_pages/about.md` | Biography, summary, experience |
 | Publications | `PUBLICATIONS.md`, `_pages/publications.md` | 17 published papers and 8 under review, with DOI, PDF and code links |
@@ -17,15 +17,13 @@ This repository is HM Nayem's professional portfolio, built as a Jekyll site for
 
 Paper PDFs are in `papers/` and `presentations/`.
 
-## Publishing with GitHub Pages
+## Site URL
 
-1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`.
-3. Save. The site will be published at `https://nayem-stat.github.io/portfolio/`.
+The site is published at <https://nayem-stat.github.io/portfolio/>.
 
 ## Updating
 
-Edit the Markdown files directly on GitHub. Keep `Last Updated` dates current.
+Edit the Markdown files directly on GitHub. Keep publication and presentation counts in sync with their source lists.
 
 ---
 

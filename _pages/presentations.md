@@ -8,6 +8,12 @@ permalink: /presentations/
 
 **23 presentations** at national and international meetings, 12 of them in statistics and data science.
 
+<div class="filter-toolbar" data-filter="main" data-filter-rows="table tbody tr">
+  <label class="sr-only" for="presentation-search">Search conference presentations</label>
+  <input class="filter-search" id="presentation-search" type="search" placeholder="Search presentation title, venue, or year…" data-filter-search>
+  <span class="filter-count" data-filter-count aria-live="polite"></span>
+</div>
+
 ---
 
 ## 📊 Statistics & Data Science

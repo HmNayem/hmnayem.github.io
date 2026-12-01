@@ -14,6 +14,16 @@ My research develops and evaluates **regularized and shrinkage estimators**, **c
 
 ## 📚 Peer-Reviewed Journal Articles, Proceedings & Reports
 
+<div class="filter-toolbar" data-filter="#published-papers">
+  <label class="sr-only" for="publication-search">Search publications</label>
+  <input class="filter-search" id="publication-search" type="search" placeholder="Search title, journal, author…" data-filter-search>
+  <button class="filter-button" type="button" data-filter-value="all" aria-pressed="true">All years</button>
+  <button class="filter-button" type="button" data-filter-value="2026" aria-pressed="false">2026</button>
+  <button class="filter-button" type="button" data-filter-value="2025" aria-pressed="false">2025</button>
+  <button class="filter-button" type="button" data-filter-value="2024" aria-pressed="false">2024</button>
+  <span class="filter-count" data-filter-count aria-live="polite"></span>
+</div>
+
 1. **Nayem, H., & Kibria, B. M. G. (2026).** A novel Ridge-Hurdle Poisson model for addressing multicollinearity in zero-inflated count data. *Communications in Statistics – Simulation and Computation*, 1–20. [DOI](https://doi.org/10.1080/03610918.2025.2610985) · [PDF](../papers/2026_1_Ridge-Hurdle_Poisson_Model.pdf) · [Code & data](https://github.com/Nayem-Stat/Ridge-Hurdle-Poisson)
 2. **Mwambeleko, E., Nayem, H., & Alluri, P. (2026).** Assessing the influence of managed lane separation type on lane deviation. *Transportation Research Record*, 03611981261433871. [PDF](../papers/2026_2_Managed_Lane_Separation.pdf)
 3. **Shita, H., Nayem, H., & Alluri, P. (2026).** Predicting injury severity of work zone crashes along Florida freeways. *Transportation Research Record*, 2680(1), 550–567. [PDF](../papers/2026_3_Work_Zone_Injury_Severity.pdf)
@@ -31,6 +41,7 @@ My research develops and evaluates **regularized and shrinkage estimators**, **c
 15. **Nayem, H., Aziz, S., & Kibria, B. M. G. (2024).** Comparison among ordinary least squares, ridge, lasso, and elastic net estimators in the presence of outliers: Simulation and application. *International Journal of Statistical Sciences*, 24(2), 25–48. [DOI](https://doi.org/10.3329/ijss.v24i20.78212) · [PDF](../papers/Paper_02_Ridge_Regression.pdf) · [Code & data](https://github.com/Nayem-Stat/Ridge-Regression-Outliers)
 16. **Nayem, H., & Kibria, B. M. G. (2024).** A simulation study on some confidence intervals for estimating the population mean under asymmetric and symmetric distribution conditions. *Journal of Statistics Applications & Probability Letters*, 11(3), 123–144. [DOI](https://doi.org/10.18576/jsapl/110303) · [PDF](../papers/Paper_01_Mean_Estimator.pdf) · [Code & data](https://github.com/Nayem-Stat/Estimating-Population-Mean)
 17. **Alluri, P., Garupal, H., Nayem, H., Shita, H., & Angel, M. (2024).** Strategies to address head-on crashes. Technical report, Florida Department of Transportation.
+{: #published-papers .publication-list}
 
 ---
 
