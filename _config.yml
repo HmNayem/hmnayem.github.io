@@ -56,7 +56,6 @@ exclude:
   - .gitignore
 
 # Collections
-collections_dir: _pages
 collections:
   pages:
     output: true
