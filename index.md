@@ -13,7 +13,7 @@ description: HM Nayem is a statistician and data scientist researching regulariz
       <p class="hero-description">I develop statistical methods and machine-learning models for challenging data—from multicollinearity and zero-inflated counts to transportation safety and high-dimensional prediction. I’m a PhD candidate in Applied Mathematics (Statistics) at Florida International University.</p>
       <div class="hero-actions">
         <a class="button button-primary" href="{{ '/publications/' | relative_url }}">Explore my research <span aria-hidden="true">→</span></a>
-        <a class="button" href="https://github.com/Nayem-Stat/portfolio/blob/main/README.md" target="_blank" rel="noreferrer">View my CV <span aria-hidden="true">↗</span></a>
+        <a class="button" href="https://github.com/HmNayem/HmNayem.github.io/blob/main/README.md" target="_blank" rel="noreferrer">View my CV <span aria-hidden="true">↗</span></a>
       </div>
       <p class="hero-location">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"></path><circle cx="12" cy="10" r="2.2"></circle></svg>
@@ -59,13 +59,13 @@ description: HM Nayem is a statistician and data scientist researching regulariz
         <span class="feature-meta">2026 · Count-data modeling</span>
         <h3>A novel Ridge-Hurdle Poisson model for addressing multicollinearity in zero-inflated count data</h3>
         <p><em>Communications in Statistics – Simulation and Computation</em></p>
-        <div class="card-links"><a href="https://doi.org/10.1080/03610918.2025.2610985" target="_blank" rel="noreferrer">Read paper ↗</a><a href="{{ '/papers/2026_1_Ridge-Hurdle_Poisson_Model.pdf' | relative_url }}">PDF ↓</a><a href="https://github.com/Nayem-Stat/Ridge-Hurdle-Poisson" target="_blank" rel="noreferrer">Code ↗</a></div>
+        <div class="card-links"><a href="https://doi.org/10.1080/03610918.2025.2610985" target="_blank" rel="noreferrer">Read paper ↗</a><a href="{{ '/papers/2026_1_Ridge-Hurdle_Poisson_Model.pdf' | relative_url }}">PDF ↓</a><a href="https://github.com/HmNayem/Ridge-Hurdle-Poisson" target="_blank" rel="noreferrer">Code ↗</a></div>
       </article>
       <article class="feature-card">
         <span class="feature-meta">2025 · Regularized regression</span>
         <h3>Evaluating estimator performance under multicollinearity: A trade-off between MSE and accuracy</h3>
         <p><em>Stats</em>, 8(2), 45</p>
-        <div class="card-links"><a href="https://doi.org/10.3390/stats8020045" target="_blank" rel="noreferrer">Read paper ↗</a><a href="{{ '/papers/2025_1_Estimator_Performance_Multicollinearity.pdf' | relative_url }}">PDF ↓</a><a href="https://github.com/Nayem-Stat/Binary-Ridge-MSE-Accuracy" target="_blank" rel="noreferrer">Code ↗</a></div>
+        <div class="card-links"><a href="https://doi.org/10.3390/stats8020045" target="_blank" rel="noreferrer">Read paper ↗</a><a href="{{ '/papers/2025_1_Estimator_Performance_Multicollinearity.pdf' | relative_url }}">PDF ↓</a><a href="https://github.com/HmNayem/Binary-Ridge-MSE-Accuracy" target="_blank" rel="noreferrer">Code ↗</a></div>
       </article>
       <article class="feature-card">
         <span class="feature-meta">2026 · Applied transportation research</span>

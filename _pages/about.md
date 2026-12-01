@@ -117,7 +117,7 @@ Statistician and data scientist with **5+ years of experience** building statist
 - **Phone:** +1 (786) 836-9846
 - **LinkedIn:** [linkedin.com/in/hm-nayem-9039b2248](https://www.linkedin.com/in/hm-nayem-9039b2248/)
 - **Google Scholar:** [HM Nayem](https://scholar.google.com/citations?user=F09k_p4AAAAJ&hl=en&oi=ao)
-- **GitHub:** [github.com/Nayem-Stat](https://github.com/Nayem-Stat)
+- **GitHub:** [github.com/HmNayem](https://github.com/HmNayem)
 
 ---
 

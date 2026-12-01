@@ -5,7 +5,7 @@ show_downloads: false
 logo: assets/profile.jpg
 
 # Social Media
-github_username: Nayem-Stat
+github_username: HmNayem
 linkedin_username: hm-nayem-9039b2248
 google_scholar: "https://scholar.google.com/citations?user=F09k_p4AAAAJ&hl=en&oi=ao"
 email: hnayem@fiu.edu
@@ -27,9 +27,9 @@ navigation:
     url: /SKILLS/
 
 # Site Settings
-baseurl: "/portfolio"
-url: "https://nayem-stat.github.io"
-repository: Nayem-Stat/portfolio
+baseurl: ""
+url: "https://hmnayem.github.io"
+repository: HmNayem/HmNayem.github.io
 
 # Markdown
 markdown: kramdown

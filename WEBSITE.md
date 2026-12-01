@@ -19,7 +19,7 @@ Paper PDFs are in `papers/` and `presentations/`.
 
 ## Site URL
 
-The site is published at <https://nayem-stat.github.io/portfolio/>.
+The site is published at <https://hmnayem.github.io/>.
 
 ## Updating
 
