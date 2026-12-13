@@ -10,7 +10,7 @@ description: HM Nayem is a statistician and data scientist researching regulariz
       <p class="eyebrow">Researcher · Statistician · Data Scientist</p>
       <h1>HM <span>Nayem</span></h1>
       <p class="hero-role">Turning complex data into clearer decisions.</p>
-      <p class="hero-description">I develop statistical methods and machine-learning models for challenging data—from multicollinearity and zero-inflated counts to transportation safety and high-dimensional prediction. I’m a PhD candidate in Applied Mathematics (Statistics) at Florida International University.</p>
+      <p class="hero-description">I develop statistical methods and machine-learning models for challenging data—from multicollinearity and zero-inflated counts to transportation safety and high-dimensional prediction. I’m a PhD candidate in Mathematical Sciences (Statistics track) at Florida International University.</p>
       <div class="hero-actions">
         <a class="button button-primary" href="{{ '/publications/' | relative_url }}">Explore my research <span aria-hidden="true">→</span></a>
         <a class="button" href="https://github.com/HmNayem/HmNayem.github.io/blob/main/README.md" target="_blank" rel="noreferrer">View my CV <span aria-hidden="true">↗</span></a>
@@ -25,7 +25,7 @@ description: HM Nayem is a statistician and data scientist researching regulariz
       <figure class="portrait-card">
         <img src="{{ '/assets/profile.jpg' | relative_url }}" alt="Portrait of HM Nayem" width="800" height="1200" fetchpriority="high">
       </figure>
-      <div class="portrait-note"><span class="portrait-note-dot"></span><span><strong>PhD Candidate</strong><small>Applied Mathematics · Statistics</small></span></div>
+      <div class="portrait-note"><span class="portrait-note-dot"></span><span><strong>PhD Candidate</strong><small>Mathematical Sciences · Statistics track</small></span></div>
       <div class="portrait-seal" aria-hidden="true">FIU</div>
     </div>
   </section>

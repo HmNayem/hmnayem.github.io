@@ -32,7 +32,7 @@ Statistician and data scientist with **5+ years of experience** building statist
 
 | Degree | Institution | Location | Timeline |
 |--------|-------------|----------|----------|
-| **PhD Candidate, Applied Mathematics (Statistics)** | Florida International University | Miami, FL | Expected 2028 |
+| **PhD Candidate, Mathematical Sciences (Statistics track)** | Florida International University | Miami, FL | Expected 2028 |
 | **MS, Statistics** | Florida International University | Miami, FL | Fall 2026 |
 | **MS, Statistics** | Jahangirnagar University | Bangladesh | Fall 2021 |
 | **BS, Statistics** | Jahangirnagar University | Bangladesh | Fall 2019 |

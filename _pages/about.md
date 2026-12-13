@@ -8,7 +8,7 @@ permalink: /about/
 
 **Statistician | Data Scientist**
 
-I'm a statistician and data scientist with **5+ years of experience** in statistical modeling, machine learning and data analysis across research, government-funded projects and industry. I am a PhD candidate in Applied Mathematics (Statistics) at Florida International University, working with Dr. B M Golam Kibria on regularized and shrinkage estimation.
+I'm a statistician and data scientist with **5+ years of experience** in statistical modeling, machine learning and data analysis across research, government-funded projects and industry. I am a PhD candidate in Mathematical Sciences (Statistics track) at Florida International University, working with Dr. B M Golam Kibria on regularized and shrinkage estimation.
 
 ---
 
@@ -22,7 +22,7 @@ Statistician and data scientist with **5+ years of experience** building statist
 
 | Degree | Institution | Location | Timeline |
 |--------|-------------|----------|----------|
-| **PhD Candidate, Applied Mathematics (Statistics)** | Florida International University | Miami, FL | Expected 2028 |
+| **PhD Candidate, Mathematical Sciences (Statistics track)** | Florida International University | Miami, FL | Expected 2028 |
 | **MS, Statistics** | Florida International University | Miami, FL | Fall 2026 |
 | **MS, Statistics** | Jahangirnagar University | Bangladesh | Fall 2021 |
 | **BS, Statistics** | Jahangirnagar University | Bangladesh | Fall 2019 |
