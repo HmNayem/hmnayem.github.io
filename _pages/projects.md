@@ -33,6 +33,8 @@ Reproducible R and Python code, data and documentation for my published papers:
 | [Ridge-Hurdle-Negative-Binomial](https://github.com/HmNayem/Ridge-Hurdle-Negative-Binomial) | The Ridge-Hurdle negative binomial regression model | *Stats* (2025) |
 | [Binary-Ridge-MSE-Accuracy](https://github.com/HmNayem/Binary-Ridge-MSE-Accuracy) | Trade-off between MSE and accuracy in logistic, lasso, elastic net and ridge regression | *Stats* (2025) |
 | [Unbiased-Convex-Estimator](https://github.com/HmNayem/Unbiased-Convex-Estimator) | An unbiased convex estimator depending on prior information | *Stats* (2025) |
+| [Prior-Information-Convex-Estimator](https://github.com/HmNayem/Prior-Information-Convex-Estimator) | A prior-information-based unbiased convex estimator for the classical linear regression model | *JSM Proceedings* (2025) |
+| [Robustness-OLS-Ridge-Outliers](https://github.com/HmNayem/Robustness-OLS-Ridge-Outliers) | Robustness of ordinary least squares and ridge estimators in the presence of outliers: A simulation study | *JSM Proceedings* (2025) |
 | [Ridge-Regression-Outliers](https://github.com/HmNayem/Ridge-Regression-Outliers) | OLS, ridge, lasso and elastic net estimators in the presence of outliers | *Int. J. Stat. Sci.* (2024) |
 | [Estimating-Population-Mean](https://github.com/HmNayem/Estimating-Population-Mean) | Confidence intervals for the population mean under asymmetric and symmetric distributions | *J. Stat. Appl. Probab. Lett.* (2024) |
 | [High-Dimensional-Gene-Expression-Data](https://github.com/HmNayem/High-Dimensional-Gene-Expression-Data) | Obesity prediction from high-dimensional gene expression data (p ≫ n) | Under review |
@@ -48,4 +50,4 @@ Reproducible R and Python code, data and documentation for my published papers:
 
 ---
 
-*Last Updated: November 2026*
+*Last Updated: December 2026*

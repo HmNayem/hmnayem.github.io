@@ -34,7 +34,7 @@ description: HM Nayem is a statistician and data scientist researching regulariz
     <div class="stat"><span class="stat-value">17</span><span class="stat-label">Publications</span></div>
     <div class="stat"><span class="stat-value">23</span><span class="stat-label">Presentations</span></div>
     <div class="stat"><span class="stat-value">10</span><span class="stat-label">Funded projects</span></div>
-    <div class="stat"><span class="stat-value">7</span><span class="stat-label">Open research repositories</span></div>
+    <div class="stat"><span class="stat-value">9</span><span class="stat-label">Open research repositories</span></div>
   </section>
 
   <section class="section reveal" id="research">
